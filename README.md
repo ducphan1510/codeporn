@@ -6,14 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 3 |
+| 2 | 4 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [data structures](#data-structures) (1)
-- [graphs](#graphs) (1)
+- [data structures](#data-structures) (2)
+- [dsu](#dsu) (1)
+- [graphs](#graphs) (2)
 - [shortest paths](#shortest-paths) (1)
 
 ---
@@ -23,12 +24,20 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 786B | [Наследство](https://codeforces.com/contest/786/problem/B) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/786/B%20-%20%D0%9D%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE/solution.cpp) |
+| 891C | [Зависть](https://codeforces.com/contest/891/problem/C) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/891/C%20-%20%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C/solution.cpp) |
+
+### dsu
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 891C | [Зависть](https://codeforces.com/contest/891/problem/C) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/891/C%20-%20%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C/solution.cpp) |
 
 ### graphs
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 786B | [Наследство](https://codeforces.com/contest/786/problem/B) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/786/B%20-%20%D0%9D%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE/solution.cpp) |
+| 891C | [Зависть](https://codeforces.com/contest/891/problem/C) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/891/C%20-%20%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C/solution.cpp) |
 
 ### shortest paths
 
