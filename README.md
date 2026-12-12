@@ -6,15 +6,16 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 3 |
+| 2 | 4 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [binary search](#binary-search) (1)
-- [constructive algorithms](#constructive-algorithms) (1)
-- [data structures](#data-structures) (1)
+- [constructive algorithms](#constructive-algorithms) (2)
+- [data structures](#data-structures) (2)
+- [greedy](#greedy) (1)
 
 ---
 
@@ -29,12 +30,20 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 484E | [Объявление на заборе](https://codeforces.com/contest/484/problem/E) | 2500 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/484/E%20-%20%D0%9E%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%B1%D0%BE%D1%80%D0%B5/solution.cpp) |
+| 865D | [Купи дешево, продай дорого](https://codeforces.com/contest/865/problem/D) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/865/D%20-%20%D0%9A%D1%83%D0%BF%D0%B8%20%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D0%BE%2C%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B9%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%BE/solution.cpp) |
 
 ### data structures
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 484E | [Объявление на заборе](https://codeforces.com/contest/484/problem/E) | 2500 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/484/E%20-%20%D0%9E%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%B1%D0%BE%D1%80%D0%B5/solution.cpp) |
+| 865D | [Купи дешево, продай дорого](https://codeforces.com/contest/865/problem/D) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/865/D%20-%20%D0%9A%D1%83%D0%BF%D0%B8%20%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D0%BE%2C%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B9%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%BE/solution.cpp) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 865D | [Купи дешево, продай дорого](https://codeforces.com/contest/865/problem/D) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/865/D%20-%20%D0%9A%D1%83%D0%BF%D0%B8%20%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D0%BE%2C%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B9%20%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%BE/solution.cpp) |
 
 ---
 
