@@ -6,24 +6,39 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 4 |
+| 3 | 6 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [data structures](#data-structures) (2)
+- [bitmasks](#bitmasks) (1)
+- [constructive algorithms](#constructive-algorithms) (1)
+- [data structures](#data-structures) (3)
 - [dsu](#dsu) (1)
 - [graphs](#graphs) (2)
 - [shortest paths](#shortest-paths) (1)
 
 ---
 
+### bitmasks
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 888G | [Xor-MST](https://codeforces.com/contest/888/problem/G) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/888/G%20-%20Xor-MST/solution.cpp) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 888G | [Xor-MST](https://codeforces.com/contest/888/problem/G) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/888/G%20-%20Xor-MST/solution.cpp) |
+
 ### data structures
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 786B | [Наследство](https://codeforces.com/contest/786/problem/B) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/786/B%20-%20%D0%9D%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE/solution.cpp) |
+| 888G | [Xor-MST](https://codeforces.com/contest/888/problem/G) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/888/G%20-%20Xor-MST/solution.cpp) |
 | 891C | [Зависть](https://codeforces.com/contest/891/problem/C) | 2300 | [C++23 (GCC 14-64, msys2)](https://github.com/ducphan1510/codeporn/blob/HEAD/891/C%20-%20%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C/solution.cpp) |
 
 ### dsu
