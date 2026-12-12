@@ -11,6 +11,8 @@ vector<pair<int, long long>> adj[8 * nmax + 3];
 long long d[8 * nmax + 3];
 vector<int> start;
 void build(int id, int l, int r){
+//    cout << id << ' ' << l << ' ' << r << '
+';
     if(l == r){
         tid[l] = id;
         return;
