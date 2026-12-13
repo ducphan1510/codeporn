@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/1416/problem/D" target="_blank" rel="noopener noreferrer">1416D — Граф и запросы</a></h2>
+<h2><a href="https://codeforces.com/contest/1416/problem/D" target="_blank" rel="noopener noreferrer">1416D — Graph and Queries</a></h2>
 
 | | |
 |---|---|
