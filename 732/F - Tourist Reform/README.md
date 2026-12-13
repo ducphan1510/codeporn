@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/732/problem/F" target="_blank" rel="noopener noreferrer">732F — Туристическая реформа</a></h2>
+<h2><a href="https://codeforces.com/contest/732/problem/F" target="_blank" rel="noopener noreferrer">732F — Tourist Reform</a></h2>
 
 | | |
 |---|---|

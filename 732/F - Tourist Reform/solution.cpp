@@ -87,13 +87,11 @@ int main(){
         if(!(num[u] == low[u])) continue;
         root = (!root ? dsu.Find(u) : (dsu.sz[root] < dsu.sz[dsu.Find(u)] ? dsu.Find(u) : root));
     }
-    cout << ans << '
-';
+    cout << ans << '\n';
     dfs(root, 0, dsu);
     for(int i = 1; i <= m; i++){
         auto [u, v] = dir[i];
-        cout << u << ' ' << v << '
-';
+        cout << u << ' ' << v << '\n';
     }
 }
  
