@@ -6,7 +6,7 @@
 
 | Total Unique Problems | Codeforces | Other OJs (VJudge) |
 |---|---|---|
-| 9 | 9 | 0 |
+| 10 | 10 | 0 |
 
 ## Codeforces
 
@@ -14,6 +14,7 @@
 |---|---|---|---|---|
 | 118E | [Bertown roads](https://codeforces.com/contest/118/problem/E) | 2000 | `dfs and similar`, `graphs` | [solution.cpp](118/E%20-%20Bertown%20roads/solution.cpp) |
 | 484E | [Sign on Fence](https://codeforces.com/contest/484/problem/E) | 2500 | `binary search`, `constructive algorithms`, `data structures` | [solution.cpp](484/E%20-%20Sign%20on%20Fence/solution.cpp) |
+| 508D | [Tanya and Password](https://codeforces.com/contest/508/problem/D) | 2500 | `dfs and similar`, `graphs` | [solution.cpp](508/D%20-%20Tanya%20and%20Password/solution.cpp) |
 | 732F | [Tourist Reform](https://codeforces.com/contest/732/problem/F) | 2300 | `dfs and similar`, `graphs` | [solution.cpp](732/F%20-%20Tourist%20Reform/solution.cpp) |
 | 786B | [Legacy](https://codeforces.com/contest/786/problem/B) | 2300 | `data structures`, `graphs`, `shortest paths` | [solution.cpp](786/B%20-%20Legacy/solution.cpp) |
 | 865D | [Buy Low Sell High](https://codeforces.com/contest/865/problem/D) | 2400 | `constructive algorithms`, `data structures`, `greedy` | [solution.cpp](865/D%20-%20Buy%20Low%20Sell%20High/solution.cpp) |
