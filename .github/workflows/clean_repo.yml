@@ -1,0 +1,44 @@
+name: Auto Clean Repo (English Names & Dedup)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clean-repo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  clean:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run repo cleaner
+        run: python3 scripts/clean_repo.py --repo . --apply
+
+      - name: Commit and push cleaned changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore: auto-clean duplicates & English names [skip ci]"
+            git push
+          else
+            echo "Repo already clean."
+          fi
