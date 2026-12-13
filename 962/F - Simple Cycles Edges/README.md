@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/962/problem/F" target="_blank" rel="noopener noreferrer">962F — Рёбра на простых циклах</a></h2>
+<h2><a href="https://codeforces.com/contest/962/problem/F" target="_blank" rel="noopener noreferrer">962F — Simple Cycles Edges</a></h2>
 
 | | |
 |---|---|
