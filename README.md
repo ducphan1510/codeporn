@@ -6,7 +6,7 @@
 
 | Total Unique Problems | Codeforces | Other OJs (VJudge) |
 |---|---|---|
-| 6 | 6 | 0 |
+| 7 | 7 | 0 |
 
 ## Codeforces
 
@@ -17,4 +17,5 @@
 | 865D | [Buy Low Sell High](https://codeforces.com/contest/865/problem/D) | 2400 | `constructive algorithms`, `data structures`, `greedy` | [solution.cpp](865/D%20-%20Buy%20Low%20Sell%20High/solution.cpp) |
 | 888G | [Xor-MST](https://codeforces.com/contest/888/problem/G) | 2300 | `bitmasks`, `constructive algorithms`, `data structures` | [solution.cpp](888/G%20-%20Xor-MST/solution.cpp) |
 | 891C | [Envy](https://codeforces.com/contest/891/problem/C) | 2300 | `data structures`, `dsu`, `graphs` | [solution.cpp](891/C%20-%20Envy/solution.cpp) |
+| 1416D | [Graph and Queries](https://codeforces.com/contest/1416/problem/D) | 2600 | `data structures`, `dsu`, `graphs`, `implementation` | [solution.cpp](1416/D%20-%20Graph%20and%20Queries/solution.cpp) |
 | 1473E | [Minimum Path](https://codeforces.com/contest/1473/problem/E) | 2400 | `graphs`, `shortest paths` | [solution.cpp](1473/E%20-%20Minimum%20Path/solution.cpp) |
