@@ -23,7 +23,7 @@ void unite(int u, int v, int id){
     if(sz[a] < sz[b]) swap(a, b);
     p[b] = a;
     sz[a] += sz[b];
-    his.push_back({v, id});
+    his.push_back({b, id});
     for(auto c : s[b]) s[a].insert(c);
     for(auto u : vers[b]) vers[a].push_back(u);
     s[b].clear();
@@ -66,7 +66,7 @@ int main(){
     for(int i = 0; i < m; i++){
         if(deled[i + 1]) continue;
         auto [u, v] = edge[i];
-        unite(u, v, 0);
+        unite(u, v, q);
     }
     for(int i = q - 1; i >= 0; i--){
         auto [tp, id] = query[i];
