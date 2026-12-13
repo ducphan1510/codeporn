@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/508/problem/D" target="_blank" rel="noopener noreferrer">508D — Таня и пароль</a></h2>
+<h2><a href="https://codeforces.com/contest/508/problem/D" target="_blank" rel="noopener noreferrer">508D — Tanya and Password</a></h2>
 
 | | |
 |---|---|

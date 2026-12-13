@@ -37,26 +37,30 @@ int main(){
         if(out[u] != 0 or in[u] != 0) rnd = u;
         if(abs(out[u] - in[u]) == 0) continue;
         else if(abs(out[u] - in[u]) > 1){
-            cout << "NO\n";
+            cout << "NO
+";
             return 0;
         }
         else if(out[u] - in[u] == 1){
             if(start){
-                cout << "NO\n";
+                cout << "NO
+";
                 return 0;
             }
             start = u;
         }
         else{
             if(End){
-                cout << "NO\n";
+                cout << "NO
+";
                 return 0;
             }
             End = u;
         }
     }
     if((start or End) and (!start or !End)){
-        cout << "NO\n";
+        cout << "NO
+";
         return 0;
     }
     vector<pair<char, char>> ans;
@@ -68,11 +72,13 @@ int main(){
         else ans.push_back(a[u]), st.pop();
     }
     if(ans.size() != n + 1){
-        cout << "NO\n";
+        cout << "NO
+";
         return 0;
     }
     reverse(ans.begin(), ans.end());
-    cout << "YES\n";
+    cout << "YES
+";
     for(auto [c1, c2] : ans) cout << c1;
     cout << ans[ans.size() - 1].second << '\n';
 }
