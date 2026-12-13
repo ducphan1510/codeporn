@@ -24,7 +24,7 @@ void unite(int u, int v, int id){
     p[b] = a;
     sz[a] += sz[b];
     his.push_back({b, id});
-    for(auto c : s[b]) s[a].insert(c);
+//    for(auto c : s[b]) s[a].insert(c);
     for(auto u : vers[b]) vers[a].push_back(u);
     s[b].clear();
 }
@@ -74,6 +74,7 @@ int main(){
         auto [u, v] = edge[id - 1];
         unite(u, v, i);
     }
+    for(int u = 1; u <= n; u++) s[Find(u)].insert({a[u], u});
     for(int i = 0; i < q; i++){
         auto [tp, id] = query[i];
         if(tp == 1) cal(id);
