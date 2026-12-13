@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/786/problem/B" target="_blank" rel="noopener noreferrer">786B — Наследство</a></h2>
+<h2><a href="https://codeforces.com/contest/786/problem/B" target="_blank" rel="noopener noreferrer">786B — Legacy</a></h2>
 
 | | |
 |---|---|

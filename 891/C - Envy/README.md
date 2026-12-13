@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/891/problem/C" target="_blank" rel="noopener noreferrer">891C — Зависть</a></h2>
+<h2><a href="https://codeforces.com/contest/891/problem/C" target="_blank" rel="noopener noreferrer">891C — Envy</a></h2>
 
 | | |
 |---|---|

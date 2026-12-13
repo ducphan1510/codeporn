@@ -32,6 +32,5 @@ int main(){
         }
         if(!added) pq.push({a[i], i, -1});
     }
-    cout << ans << '
-';
+    cout << ans << '\n';
 }

@@ -61,6 +61,5 @@ int main(){
         add(x);
     }
     dfs(1, 29);
-    cout << dp[1] << '
-';
+    cout << dp[1] << '\n';
 }

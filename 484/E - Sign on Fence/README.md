@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/484/problem/E" target="_blank" rel="noopener noreferrer">484E — Объявление на заборе</a></h2>
+<h2><a href="https://codeforces.com/contest/484/problem/E" target="_blank" rel="noopener noreferrer">484E — Sign on Fence</a></h2>
 
 | | |
 |---|---|

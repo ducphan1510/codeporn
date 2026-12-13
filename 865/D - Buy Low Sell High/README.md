@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/865/problem/D" target="_blank" rel="noopener noreferrer">865D — Купи дешево, продай дорого</a></h2>
+<h2><a href="https://codeforces.com/contest/865/problem/D" target="_blank" rel="noopener noreferrer">865D — Buy Low Sell High</a></h2>
 
 | | |
 |---|---|
