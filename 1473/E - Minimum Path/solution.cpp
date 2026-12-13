@@ -5,7 +5,6 @@ long long getbit(long long mask, long long i){return (mask & (1ll << i));}
 long long on(long long mask, long long i){return (mask bitor (1ll << i));}
 long long off(long long mask, long long i){return ((mask bitor (1ll << i)) ^ (1ll << i));}
 int cnt_bit(long long mask){return __builtin_popcountll(mask);}
-
 const int nmax = 2e5;
 int n, m;
 long long d[nmax + 3][3][3];
