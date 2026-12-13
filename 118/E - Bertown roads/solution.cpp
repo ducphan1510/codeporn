@@ -35,19 +35,16 @@ int main(){
     tarjan(1, 0);
     for(int u = 1; u <= n; u++){
         if(!num[u]){
-            cout << 0 << '
-';
+            cout << 0 << '\n';
             return 0;
         }
         for(auto [v, id] : adj[u]){
             if(low[v] > num[u]){
-                cout << 0 << '
-';
+                cout << 0 << '\n';
                 return 0;
             }
         }
     }
     dfs(1, 0);
-    for(auto [u, v] : edge) cout << u << ' ' << v << '
-';
+    for(auto [u, v] : edge) cout << u << ' ' << v << '\n';
 }

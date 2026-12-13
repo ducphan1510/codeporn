@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/118/problem/E" target="_blank" rel="noopener noreferrer">118E — Дороги в Бертауне</a></h2>
+<h2><a href="https://codeforces.com/contest/118/problem/E" target="_blank" rel="noopener noreferrer">118E — Bertown roads</a></h2>
 
 | | |
 |---|---|
