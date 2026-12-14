@@ -31,7 +31,6 @@ int main(){
             s += cnt * (cnt - 1);
         }
         long long ans = fact[n - 1] * ((1ll * n * n - s) % mod) % mod;
-        cout << ans << '
-';
+        cout << ans << '\n';
     }
 }
