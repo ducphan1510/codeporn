@@ -25,7 +25,6 @@ int main(){
         long long g = __gcd(n - 1, m);
         long long mx = n * (m - 1);
         long long diff = mx - t;
-        cout << mx - (diff % g) << '
-';
+        cout << mx - (diff % g) << '\n';
     }
 }
