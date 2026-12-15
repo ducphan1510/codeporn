@@ -16,8 +16,7 @@ int main(){
     while(t--){
         long long a, b, ans = 1e18;
         cin >> a >> b;
-        if(a == b) cout << -1 << '
-';
+        if(a == b) cout << -1 << '\n';
         else{
             for(long long i = 2; i <= sqrt(max(a, b)); i++){
                 if(a % i == 0 and b % i == 0){
@@ -30,8 +29,7 @@ int main(){
             }
             if(a != 1 and a != b) ans = min(ans, a);
             if(b != 1 and a != b) ans = min(ans, b);
-            cout << (ans == 1e18 ? -1 : ans) << '
-';
+            cout << (ans == 1e18 ? -1 : ans) << '\n';
         }
     }
 }
