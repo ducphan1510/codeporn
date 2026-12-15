@@ -35,10 +35,8 @@ int main(){
             t += a[i];
         }
         if(n == 1){
-            cout << a[1] << '
-';
-            cout << 0 << '
-';
+            cout << a[1] << '\n';
+            cout << 0 << '\n';
             continue;
         }
         long long g = __gcd(n - 1, m);
@@ -47,11 +45,9 @@ int main(){
         long long r = diff % g;
         long long ans = mx - r;
         if(ans == t){
-            cout << ans << '
-';
+            cout << ans << '\n';
             for(int i = 1; i <= n; i++) cout << 0 << ' ';
-            cout << '
-';
+            cout << '\n';
             continue;
         }
         long long d = (diff - r) % m;
@@ -68,10 +64,8 @@ int main(){
             long long D = ((B - a[i]) % m + m) % m;
             c[i] = ((S - D) % m + m) % m;
         }
-        cout << ans << '
-';
+        cout << ans << '\n';
         for(int i = 1; i <= n; i++) cout << c[i] << ' ';
-        cout << '
-';
+        cout << '\n';
     }
 }
