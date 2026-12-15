@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/2293/problem/C" target="_blank" rel="noopener noreferrer">2293C — Подходящие пары</a></h2>
+<h2><a href="https://codeforces.com/contest/2293/problem/C" target="_blank" rel="noopener noreferrer">2293C — Suitable Pairs</a></h2>
 
 | | |
 |---|---|

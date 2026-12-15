@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/2293/problem/D" target="_blank" rel="noopener noreferrer">2293D — Вес всех перестановок</a></h2>
+<h2><a href="https://codeforces.com/contest/2293/problem/D" target="_blank" rel="noopener noreferrer">2293D — Weight of All Permutations</a></h2>
 
 | | |
 |---|---|
