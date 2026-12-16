@@ -50,8 +50,7 @@ int main(){
     }
     int start = id(1, 1);
     if(start == -1){
-        cout << -1 << '
-';
+        cout << -1 << '\n';
         return 0;
     }
     memset(d, 0x3f, sizeof(d));
@@ -71,8 +70,6 @@ int main(){
     }
     int End = id(n, m);
     int ans = (End != -1 ? d[End] : min(d[k + n - 1], d[k + n + m - 1]));
-    if(ans >= 1e9) cout << -1 << '
-';
-    else cout << ans << '
-';
+    if(ans >= 1e9) cout << -1 << '\n';
+    else cout << ans << '\n';
 }

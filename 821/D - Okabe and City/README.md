@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/821/problem/D" target="_blank" rel="noopener noreferrer">821D — Окабэ и город</a></h2>
+<h2><a href="https://codeforces.com/contest/821/problem/D" target="_blank" rel="noopener noreferrer">821D — Okabe and City</a></h2>
 
 | | |
 |---|---|

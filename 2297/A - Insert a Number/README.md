@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/2297/problem/A" target="_blank" rel="noopener noreferrer">2297A — Вставьте число</a></h2>
+<h2><a href="https://codeforces.com/contest/2297/problem/A" target="_blank" rel="noopener noreferrer">2297A — Insert a Number</a></h2>
 
 | | |
 |---|---|

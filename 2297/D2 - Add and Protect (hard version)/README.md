@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/2297/problem/D2" target="_blank" rel="noopener noreferrer">2297D2 — Добавить и защитить (сложная версия)</a></h2>
+<h2><a href="https://codeforces.com/contest/2297/problem/D2" target="_blank" rel="noopener noreferrer">2297D2 — Add and Protect (hard version)</a></h2>
 
 | | |
 |---|---|
