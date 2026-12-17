@@ -6,7 +6,7 @@
 
 | Total Unique Problems | Codeforces | Other OJs (VJudge) |
 |---|---|---|
-| 20 | 19 | 1 |
+| 32 | 19 | 13 |
 
 ## Codeforces
 
@@ -36,4 +36,16 @@
 
 | OJ | Problem | Solution |
 |---|---|---|
+| AtCoder | AtCoder-abc284_c | [solution.cpp](vjudge/contest_827009/A_AtCoder-abc284_c/solution.cpp) |
+| CSES | CSES-1192 | [solution.cpp](vjudge/contest_827009/B_CSES-1192/solution.cpp) |
+| CSES | CSES-1193 | [solution.cpp](vjudge/contest_827009/F_CSES-1193/solution.cpp) |
+| CSES | CSES-1734 | [solution.cpp](vjudge/contest_825972/A_CSES-1734/solution.cpp) |
+| CSES | CSES-2206 | [solution.cpp](vjudge/contest_825972/B_CSES-2206/solution.cpp) |
+| EOlymp | EOlymp-996 | [solution.cpp](vjudge/contest_827009/C_EOlymp-996/solution.cpp) |
+| HackerRank | HackerRank-maximum-element | [solution.cpp](vjudge/contest_751100/E_HackerRank-maximum-element/solution.cpp) |
+| SPOJ | SPOJ-AKBAR | [solution.cpp](vjudge/contest_827009/H_SPOJ-AKBAR/solution.cpp) |
+| SPOJ | SPOJ-ELEVTRBL | [solution.cpp](vjudge/contest_827009/D_SPOJ-ELEVTRBL/solution.cpp) |
+| SPOJ | SPOJ-NAKANJ | [solution.cpp](vjudge/contest_827009/G_SPOJ-NAKANJ/solution.cpp) |
 | VJudge | contest_875985/D_洛谷-P3979 | [solution.cpp](vjudge/contest_875985/D_%E6%B4%9B%E8%B0%B7-P3979/solution.cpp) |
+| VNOJ | VNOJ-nkbracke | [solution.cpp](vjudge/contest_841355/A_VNOJ-nkbracke/solution.cpp) |
+| VNOJ | VNOJ-vmunch | [solution.cpp](vjudge/contest_827009/E_VNOJ-vmunch/solution.cpp) |
