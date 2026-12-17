@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/1398/problem/E" target="_blank" rel="noopener noreferrer">1398E — Два типа заклинаний</a></h2>
+<h2><a href="https://codeforces.com/contest/1398/problem/E" target="_blank" rel="noopener noreferrer">1398E — Two Types of Spells</a></h2>
 
 | | |
 |---|---|

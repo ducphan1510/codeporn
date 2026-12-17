@@ -57,7 +57,6 @@ int main(){
             res -= *s[1].begin();
             if (s[0].size() > 0) res += *s[0].rbegin();
         }
-        cout << res << '
-';
+        cout << res << '\n';
     }
 }
