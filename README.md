@@ -6,7 +6,7 @@
 
 | Total Unique Problems | Codeforces | Other OJs (VJudge) |
 |---|---|---|
-| 21 | 20 | 1 |
+| 22 | 20 | 2 |
 
 ## Codeforces
 
@@ -38,3 +38,4 @@
 | OJ | Problem | Solution |
 |---|---|---|
 | VJudge | contest_875985/D_洛谷-P3979 | [solution.cpp](vjudge/contest_875985/D_%E6%B4%9B%E8%B0%B7-P3979/solution.cpp) |
+| VJudge | contest_875985/E | [solution.cpp](vjudge/contest_875985/E/solution.cpp) |
