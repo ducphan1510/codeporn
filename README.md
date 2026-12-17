@@ -6,7 +6,7 @@
 
 | Total Unique Problems | Codeforces | Other OJs (VJudge) |
 |---|---|---|
-| 19 | 19 | 0 |
+| 20 | 19 | 1 |
 
 ## Codeforces
 
@@ -31,3 +31,9 @@
 | 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | `bitmasks`, `math` | [solution.cpp](2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 | 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | `math`, `number theory` | [solution.cpp](2297/D1%20-%20Add%20and%20Protect%20%28easy%20version%29/solution.cpp) |
 | 2297D2 | [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2) | Unrated | `chinese remainder theorem`, `math`, `number theory` | [solution.cpp](2297/D2%20-%20Add%20and%20Protect%20%28hard%20version%29/solution.cpp) |
+
+## Other OJs (VJudge)
+
+| OJ | Problem | Solution |
+|---|---|---|
+| VJudge | contest_875985/D_洛谷-P3979 | [solution.cpp](vjudge/contest_875985/D_%E6%B4%9B%E8%B0%B7-P3979/solution.cpp) |
