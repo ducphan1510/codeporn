@@ -81,6 +81,5 @@ int main(){
         add(i, m + u, 1e18);
         add(i, m + v, 1e18);
     }
-    cout << tot - flow() << '
-';
+    cout << tot - flow() << '\n';
 }

@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/1082/problem/G" target="_blank" rel="noopener noreferrer">1082G — Петя и граф</a></h2>
+<h2><a href="https://codeforces.com/contest/1082/problem/G" target="_blank" rel="noopener noreferrer">1082G — Petya and Graph</a></h2>
 
 | | |
 |---|---|
