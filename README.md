@@ -6,7 +6,7 @@
 
 | Total Unique Problems | Codeforces | Other OJs (VJudge) |
 |---|---|---|
-| 24 | 21 | 3 |
+| 25 | 21 | 4 |
 
 ## Codeforces
 
@@ -32,12 +32,13 @@
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | `math`, `number theory` | [solution.cpp](2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
 | 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | `bitmasks`, `math` | [solution.cpp](2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 | 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | `math`, `number theory` | [solution.cpp](2297/D1%20-%20Add%20and%20Protect%20%28easy%20version%29/solution.cpp) |
-| 2297D2 | [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2) | Unrated | `chinese remainder theorem`, `math`, `number theory` | [solution.cpp](2297/D2%20-%20Add%20and%20Protect%20%28hard%20version%29/solution.cpp) |
+| 2297D2 | [Add and Protect (hard version)](https://codeforces.com/contest/2297/problem/D2) | Unrated | `chinese remainder theorem`, `constructive algorithms`, `math`, `number theory` | [solution.cpp](2297/D2%20-%20Add%20and%20Protect%20%28hard%20version%29/solution.cpp) |
 
 ## Other OJs (VJudge)
 
 | OJ | Problem | Solution |
 |---|---|---|
 | AtCoder | AtCoder-ahc001_a | [solution.cpp](vjudge/AtCoder/ahc001_a/solution.cpp) |
+| AtCoder | AtCoder-ahc011_a | [solution.cpp](vjudge/AtCoder/ahc011_a/solution.cpp) |
 | VJudge | contest_875985/D_洛谷-P3979 | [solution.cpp](vjudge/contest_875985/D_%E6%B4%9B%E8%B0%B7-P3979/solution.cpp) |
 | VJudge | contest_875985/E | [solution.cpp](vjudge/contest_875985/E/solution.cpp) |
