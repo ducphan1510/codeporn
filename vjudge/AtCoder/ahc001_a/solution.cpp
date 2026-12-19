@@ -56,32 +56,32 @@ bool nxt_move(int& id, hcn& old_box, double &delta, double& cur){
 }
 double t0 = 2e6, T = 2e6, t1 = 2e2;
 void solve(){
-    long long best = 0;
-    double cur = 0;
-    for(int i = 1; i <= n; i++) cur += p(i) / (1.0 * n);
-    best = max(best, (long long)(cur));
+    double best = 0, cur = 0;
+    for(int i = 1; i <= n; i++) cur += p(i), ans[i] = a[i];
+    best = max(best, cur);
     int id, loop = 0;
     hcn old_box;
-    while(clock() <= time_limit){
+    while(true){
         double delta;
         loop++;
         if(loop % 1024 == 0){
             double prog = (double)(clock()) / (double)(time_limit);
+            if(prog >= 1.0) break;
             T = t0 * pow(t1 / t0, prog);
         }
         if(!nxt_move(id, old_box, delta, cur)) continue;
         if(delta <= 0){
             if(cur > best) for(int i = 1; i <= n; i++) ans[i] = a[i];
-            best = max(best, (long long)(cur));
+            best = max(best, cur);
         }
         else{
             double rn = rng_db(), chance = exp((-delta) / T);
             if(rn <= chance) continue;
             delta -= p(id);
-            cur -= p(id) / (1.0 * n);
+            cur -= p(id);
             a[id] = old_box;
             delta += p(id);
-            cur += p(id) / (1.0 * n);
+            cur += p(id);
         }
     }
     for(int i = 1; i <= n; i++) cout << ans[i].x << ' ' << ans[i].y << ' ' << ans[i].u << ' ' << ans[i].v << '\n';
