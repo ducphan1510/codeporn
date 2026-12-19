@@ -11,7 +11,7 @@ int n, x[nmax + 3], y[nmax + 3];
 long long r[nmax + 3];
 mt19937_64 rng(67671510);
 int rnd(int l, int r){return l + (int)(rng() % (unsigned long long)(r - l + 1));}
-double rng_db(){return (double)(rng() % 100 + 1) / 100.0;}
+double rng_db(){return (double)(rng() % 10000 + 1) / 10000.0;}
 struct hcn{
     int x, y, u, v;
     long long area(){return 1ll * (u - x) * (v - y);}
@@ -59,27 +59,32 @@ void solve(){
     long long best = 0;
     double cur = 0;
     for(int i = 1; i <= n; i++) cur += p(i) / (1.0 * n);
-    best = max(best, (long long)(cur * 1e9));
-    int id;
+    best = max(best, (long long)(cur));
+    int id, loop = 0;
     hcn old_box;
     while(clock() <= time_limit){
         double delta;
-        double prog = (double)(clock()) / (double)(time_limit);
-        T = t0 * pow(t0 / t1, prog);
+        loop++;
+        if(loop % 1024 == 0){
+            double prog = (double)(clock()) / (double)(time_limit);
+            T = t0 * pow(t1 / t0, prog);
+        }
         if(!nxt_move(id, old_box, delta, cur)) continue;
         if(delta <= 0){
-            for(int i = 1; i <= n; i++) ans[i] = a[i];
-            best = max(best, (long long)(cur * 1e9));
+            if(cur > best) for(int i = 1; i <= n; i++) ans[i] = a[i];
+            best = max(best, (long long)(cur));
         }
         else{
             double rn = rng_db(), chance = exp((-delta) / T);
             if(rn <= chance) continue;
             delta -= p(id);
+            cur -= p(id) / (1.0 * n);
             a[id] = old_box;
             delta += p(id);
+            cur += p(id) / (1.0 * n);
         }
     }
-    for(int i = 1; i <= n; i++) cout << a[i].x << ' ' << a[i].y << ' ' << a[i].u << ' ' << a[i].v << '\n';
+    for(int i = 1; i <= n; i++) cout << ans[i].x << ' ' << ans[i].y << ' ' << ans[i].u << ' ' << ans[i].v << '\n';
 }
 int main(){
     ios::sync_with_stdio(0);cin.tie(0);cout.tie(0);
