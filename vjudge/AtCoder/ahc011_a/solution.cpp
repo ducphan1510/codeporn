@@ -73,7 +73,7 @@ struct state{
     }
 };
 vector<pair<state, int>> best;
-const int max_state = 1030000, beam_size = 128;
+const int max_state = 1030000, beam_size = 300;
 pair<int, int> trace[max_state + 3];
 int cur_state = 0, t;
 tuple<long long, int, int> ans = {-1, 0, 0};
