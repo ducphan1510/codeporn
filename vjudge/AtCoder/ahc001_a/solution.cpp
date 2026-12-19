@@ -6,7 +6,7 @@ long long on(long long mask, long long i){return (mask bitor (1ll << i));}
 long long off(long long mask, long long i){return ((mask bitor (1ll << i)) ^ (1ll << i));}
 int cnt_bit(long long mask){return __builtin_popcountll(mask);}
 const int nmax = 2e2;
-const auto time_limit = 4.0 * CLOCKS_PER_SEC;
+const auto time_limit = 4.7 * CLOCKS_PER_SEC;
 int n, x[nmax + 3], y[nmax + 3];
 long long r[nmax + 3];
 mt19937_64 rng(67671510);
@@ -77,10 +77,8 @@ void solve(){
         else{
             double rn = rng_db(), chance = exp((-delta) / T);
             if(rn <= chance) continue;
-            delta -= p(id);
             cur -= p(id);
             a[id] = old_box;
-            delta += p(id);
             cur += p(id);
         }
     }
