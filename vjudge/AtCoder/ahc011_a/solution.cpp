@@ -62,7 +62,7 @@ struct state{
                 mx = max(mx, (long long)dsu.sz[i]);
             }
         }
-        return (mx == n * n - 1 ? 1e18 : mx * 67 + cnt);
+        return (mx == n * n - 1 ? 1e18 : mx * 101 + cnt);
     }
     long long Hash(){
         long long ans = 0;
@@ -73,7 +73,7 @@ struct state{
     }
 };
 vector<pair<state, int>> best;
-const int max_state = 1030000, beam_size = 100;
+const int max_state = 1030000, beam_size = 128;
 pair<int, int> trace[max_state + 3];
 int cur_state = 0, t;
 tuple<long long, int, int> ans = {-1, 0, 0};
