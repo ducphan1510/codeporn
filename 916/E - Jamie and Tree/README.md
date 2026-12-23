@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/916/problem/E" target="_blank" rel="noopener noreferrer">916E — Джейми и дерево</a></h2>
+<h2><a href="https://codeforces.com/contest/916/problem/E" target="_blank" rel="noopener noreferrer">916E — Jamie and Tree</a></h2>
 
 | | |
 |---|---|

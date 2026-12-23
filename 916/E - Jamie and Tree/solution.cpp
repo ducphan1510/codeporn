@@ -162,8 +162,7 @@ int main(){
             else{
                 ans = st.get(in[v], out[v]);
             }
-            cout << ans << '
-';
+            cout << ans << '\n';
         }
     }
 }
