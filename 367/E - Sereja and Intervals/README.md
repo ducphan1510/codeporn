@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/367/problem/E" target="_blank" rel="noopener noreferrer">367E — Сережа и отрезки</a></h2>
+<h2><a href="https://codeforces.com/contest/367/problem/E" target="_blank" rel="noopener noreferrer">367E — Sereja and Intervals</a></h2>
 
 | | |
 |---|---|

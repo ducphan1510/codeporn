@@ -20,8 +20,7 @@ int main(){
     }
     cin >> n >> m >> x;
     if(n > m){
-        cout << 0 << '
-';
+        cout << 0 << '\n';
         return 0;
     }
     dp[0][0] = 1;
@@ -56,6 +55,5 @@ int main(){
     }
     long long ans = dp[n][n];
     for(int i = 1; i <= n; i++) ans = ans * i % mod;
-    cout << ans << '
-';
+    cout << ans << '\n';
 }
