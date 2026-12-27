@@ -6,8 +6,7 @@ long long on(long long mask, long long i){return (mask bitor (1ll << i));}
 long long off(long long mask, long long i){return ((mask bitor (1ll << i)) ^ (1ll << i));}
 int cnt_bit(long long mask){return __builtin_popcountll(mask);}
 int query(int i, int j){
-    cout << "? " << i << ' ' << j << '
-' << flush;
+    cout << "? " << i << ' ' << j << '\n' << flush;
     int ans;
     cin >> ans;
     return ans;
@@ -29,8 +28,7 @@ int main(){
             else s0.push_back(k);
         }
         if(s0.empty()){
-            cout << "! 1" << '
-' << flush;
+            cout << "! 1" << '\n' << flush;
             continue;
         }
         int i = 0, j = 0;
@@ -38,7 +36,6 @@ int main(){
             if(!query(s1[i], s0[j])) i++;
             else j++;
         }
-        cout << "! " << s1[i] << '
-' << flush;
+        cout << "! " << s1[i] << '\n' << flush;
     }
 }

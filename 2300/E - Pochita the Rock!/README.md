@@ -1,4 +1,4 @@
-<h2><a href="https://codeforces.com/contest/2300/problem/E" target="_blank" rel="noopener noreferrer">2300E — Почита-рокер!</a></h2>
+<h2><a href="https://codeforces.com/contest/2300/problem/E" target="_blank" rel="noopener noreferrer">2300E — Pochita the Rock!</a></h2>
 
 | | |
 |---|---|
